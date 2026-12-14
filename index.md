@@ -5,80 +5,6 @@ title: 白紫晨 · 游戏设计思考录
 
 # 游戏设计思考录
 
-> 游戏策划分析与技术学习的综合笔记
-> 涵盖数值设计、系统策划、开发方法论与编程实践
-
----
-
-## 系统设计理论
-
-### SOC 系统设计方法论（7 篇）
-
-<p class="method-intro">一套「沙盒生存游戏的设计尺子」。全部是<b>可迁移内核</b>——项目事实只在浅案例里作佐证，不当标准。每篇含定位三问、四种「设计死法」诊断器与决策检查清单。</p>
-
-<a class="method-index" href="{{ '/soc-methodology/' | relative_url }}">总览与使用顺序　先答灵魂问题 → 定位三问 → 四死法诊断 → 按题材查手册</a>
-
-<ul class="method-list">
-  <li>
-    <a class="method-name" href="{{ '/soc-methodology/家园系统方法论' | relative_url }}">家园系统</a>
-    <span class="method-core">家园 = 成长循环载体，非仓库；双轨成长轴</span>
-  </li>
-  <li>
-    <a class="method-name" href="{{ '/soc-methodology/载具平台系统方法论' | relative_url }}">载具平台</a>
-    <span class="method-core">平台 = 能力放大器 + 依赖链四漏勺</span>
-  </li>
-  <li>
-    <a class="method-name" href="{{ '/soc-methodology/玩法循环方法论' | relative_url }}">玩法循环</a>
-    <span class="method-core">产能 = 风险阀门 + 零和掠夺 + 正和养成回收</span>
-  </li>
-  <li>
-    <a class="method-name" href="{{ '/soc-methodology/生存属性系统方法论' | relative_url }}">生存属性</a>
-    <span class="method-core">属性三层骨架 + 互转兑换表</span>
-  </li>
-  <li>
-    <a class="method-name" href="{{ '/soc-methodology/采集链路方法论' | relative_url }}">采集链路</a>
-    <span class="method-core">先定操作粒度；采集三要素</span>
-  </li>
-  <li>
-    <a class="method-name" href="{{ '/soc-methodology/射击战斗方法论' | relative_url }}">射击战斗</a>
-    <span class="method-core">手感词条化 + 部位万分比 + 耗材净支出</span>
-  </li>
-  <li>
-    <a class="method-name" href="{{ '/soc-methodology/交互易用性方法论' | relative_url }}">交互易用性</a>
-    <span class="method-core">优化即减摩；四维判据</span>
-  </li>
-</ul>
-
-### 其他系统设计思考
-
-**1. [使用OpenClaw进行多agent辅助游戏设计的思考](04-reaction-mode-design)**
-
-从多Agent协作的角度，探讨了Actor-Critic架构在游戏内容设计中的应用，以及强化学习思想对设计Prompt和调度架构的启发。
-
-**2. [游戏反应模式设计策略：运动反应 vs 认知反应的选择与平衡](17-reaction-mode-design.md)**  *WIP*
-
-从反应模式分析了两类反应类型对应的游戏风格、受众以及数值设计范式区别。
-
----
-
-## 实践项目
-
-**1. [自由的边界(Papers, Please AI版）](papers-please-ai/)**
-
-以Lucas Pope开发的《Papers, please》、以及《绝区零》办证件活动玩法为灵感，使用OpenClaw开发的入境审批模拟游戏。玩家扮演米国入境审查官，和AI大模型扮演的不同背景的申请人进行自由对话，决定是否放行。放行结果对游戏结局产生影响，例如拒绝过多留学生导致科技停滞。
-
-**2. [Wireless Communication Journey](https://wvlsinvj.manus.space/)**
-
-使用Manus开发的网页小游戏，通俗地解释了信息从发送者传输到接收者的全过程及其原理。
-
-**3. [沙盒生存策划助手 · 配置实况](agent-design/)**
-
-一套面向 SOC 策划的设计助手：四层结构（宪法 / 技能 / 知识底座 / 记忆）、20 个技能、26 篇方法论、一条命令挂载新项目并自动扫配置表。项目相关内容已脱敏，通用层源码在页面末尾可直接看。
-
-**4. [系统策划的领域 Harness](20-soc-domain-harness.pdf)**
-
-把系统策划工作中的五类高频事务（查实现 / 写初稿 / 做原型 / 管知识 / 合表冲突）整合成一套本地工作台：五处信息接成可检索底座，沉淀 95 条领域知识，每个入口先写清「什么算做对」，缺陷定位效率提升 90%+。8 页 PDF，含界面截图与两个完整案例。
-
 ---
 
 ## 设计思考集
@@ -176,6 +102,73 @@ title: 白紫晨 · 游戏设计思考录
 
 <img src="游戏成就截图/LOL合肥市蜀山区第一金属大师.png" alt="LOL合肥市蜀山区第一金属大师" width="50%">
 
+
+---
+
+## 实践项目
+
+**1. [系统策划的领域 Harness](20-soc-domain-harness.pdf)**
+
+把系统策划工作中的五类高频事务（查实现 / 写初稿 / 做原型 / 管知识 / 合表冲突）整合成一套本地工作台：五处信息接成可检索底座，沉淀 95 条领域知识，每个入口先写清「什么算做对」，缺陷定位效率提升 90%+。8 页 PDF，含界面截图与两个完整案例。
+
+**2. [自由的边界(Papers, Please AI版）](papers-please-ai/)**
+
+以Lucas Pope开发的《Papers, please》、以及《绝区零》办证件活动玩法为灵感，使用OpenClaw开发的入境审批模拟游戏。玩家扮演米国入境审查官，和AI大模型扮演的不同背景的申请人进行自由对话，决定是否放行。放行结果对游戏结局产生影响，例如拒绝过多留学生导致科技停滞。
+
+**3. [Wireless Communication Journey](https://wvlsinvj.manus.space/)**
+
+使用Manus开发的网页小游戏，通俗地解释了信息从发送者传输到接收者的全过程及其原理。
+
+---
+
+## 系统设计理论
+
+### SOC 系统设计方法论（7 篇）
+
+<p class="method-intro">一套「沙盒生存游戏的设计尺子」。全部是<b>可迁移内核</b>——项目事实只在浅案例里作佐证，不当标准。每篇含定位三问、四种「设计死法」诊断器与决策检查清单。</p>
+
+<a class="method-index" href="{{ '/soc-methodology/' | relative_url }}">总览与使用顺序　先答灵魂问题 → 定位三问 → 四死法诊断 → 按题材查手册</a>
+
+<ul class="method-list">
+  <li>
+    <a class="method-name" href="{{ '/soc-methodology/家园系统方法论' | relative_url }}">家园系统</a>
+    <span class="method-core">家园 = 成长循环载体，非仓库；双轨成长轴</span>
+  </li>
+  <li>
+    <a class="method-name" href="{{ '/soc-methodology/载具平台系统方法论' | relative_url }}">载具平台</a>
+    <span class="method-core">平台 = 能力放大器 + 依赖链四漏勺</span>
+  </li>
+  <li>
+    <a class="method-name" href="{{ '/soc-methodology/玩法循环方法论' | relative_url }}">玩法循环</a>
+    <span class="method-core">产能 = 风险阀门 + 零和掠夺 + 正和养成回收</span>
+  </li>
+  <li>
+    <a class="method-name" href="{{ '/soc-methodology/生存属性系统方法论' | relative_url }}">生存属性</a>
+    <span class="method-core">属性三层骨架 + 互转兑换表</span>
+  </li>
+  <li>
+    <a class="method-name" href="{{ '/soc-methodology/采集链路方法论' | relative_url }}">采集链路</a>
+    <span class="method-core">先定操作粒度；采集三要素</span>
+  </li>
+  <li>
+    <a class="method-name" href="{{ '/soc-methodology/射击战斗方法论' | relative_url }}">射击战斗</a>
+    <span class="method-core">手感词条化 + 部位万分比 + 耗材净支出</span>
+  </li>
+  <li>
+    <a class="method-name" href="{{ '/soc-methodology/交互易用性方法论' | relative_url }}">交互易用性</a>
+    <span class="method-core">优化即减摩；四维判据</span>
+  </li>
+</ul>
+
+### 其他系统设计思考
+
+**1. [使用OpenClaw进行多agent辅助游戏设计的思考](04-reaction-mode-design)**
+
+从多Agent协作的角度，探讨了Actor-Critic架构在游戏内容设计中的应用，以及强化学习思想对设计Prompt和调度架构的启发。
+
+**2. [游戏反应模式设计策略：运动反应 vs 认知反应的选择与平衡](17-reaction-mode-design.md)**  *WIP*
+
+从反应模式分析了两类反应类型对应的游戏风格、受众以及数值设计范式区别。
 
 ---
 
