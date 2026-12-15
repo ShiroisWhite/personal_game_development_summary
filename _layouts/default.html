@@ -147,7 +147,7 @@
 
     var buttons = Array.prototype.slice.call(cloud.querySelectorAll("button[data-topic]"));
     var cards = Array.prototype.slice.call(section.querySelectorAll(".note-group .note-card"));
-    var groups = Array.prototype.slice.call(section.querySelectorAll(".note-group"));
+    var groups = Array.prototype.slice.call(section.querySelectorAll(".note-group:not([data-filter-static])"));
     var resultName = document.getElementById("topic-result-name");
     var resultCount = document.getElementById("topic-result-count");
     var clear = document.getElementById("topic-result-clear");
@@ -182,6 +182,10 @@
         group.hidden = shown === 0;
         var count = group.querySelector(".note-group__count");
         if (count) { count.textContent = shown + " 篇"; }
+      });
+
+      Array.prototype.forEach.call(section.querySelectorAll(".note-group[data-filter-static]"), function (group) {
+        group.hidden = !!topic;
       });
 
       result.hidden = !topic;
