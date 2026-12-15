@@ -3,107 +3,452 @@ layout: default
 title: 白紫晨 · 游戏设计思考录
 ---
 
-# 游戏设计思考录
+<div class="home-hero">
+  <p class="home-hero__kicker">白紫晨 · 游戏系统策划</p>
+  <h1 id="游戏设计思考录">游戏设计思考录</h1>
+  <p class="home-hero__lede">写系统设计、数值推演，也记录 AI 如何进入策划的日常工作。</p>
+  <div class="home-hero__stats">
+    <a href="#设计思考集"><strong>19</strong><span>篇设计思考</span></a>
+    <a href="#系统设计理论"><strong>7</strong><span>篇方法论</span></a>
+    <a href="#实践项目"><strong>2</strong><span>个实践项目</span></a>
+  </div>
+  <p class="home-hero__actions">
+    <a class="hero-cta hero-cta--primary" href="#featured">从三篇代表作开始 <span aria-hidden="true">↓</span></a>
+    <a class="hero-cta" href="#design-notes">全部文章</a>
+  </p>
+</div>
 
----
+<section class="home-section" aria-labelledby="featured">
+  <h2 id="featured">从这里开始</h2>
+  <p class="home-section__lede">第一次来，就从这三篇读起。</p>
+  <div class="feature-grid">
+    <article class="feature-card feature-card--lead">
+      <a class="feature-card__link" href="20-soc-domain-harness.pdf">
+        <div class="feature-card__copy">
+          <p class="feature-card__meta"><span class="feature-card__pick">精选 01</span><span>AI 工作流 · 领域 Harness</span></p>
+          <h3 class="feature-card__title">系统策划的领域 Harness</h3>
+          <p class="feature-card__desc">把系统策划工作中的五类高频事务——查实现、写初稿、做原型、管知识、合表冲突——收进一套可检索的本地工作台。五处信息接成底座，沉淀 95 条领域知识，缺陷定位效率提升 90%+。</p>
+          <p class="feature-card__foot"><span class="feature-card__kind">PDF · 8 页</span><span class="feature-card__more">阅读全文 <span aria-hidden="true">→</span></span></p>
+        </div>
+        <figure class="feature-card__media">
+          <img src="assets/home/feature-harness.jpg" alt="Harness 的购买菜单界面：左侧为武器列表，右侧为选中武器的属性与购买按钮" width="914" height="511" fetchpriority="high">
+        </figure>
+      </a>
+    </article>
+    <article class="feature-card">
+      <a class="feature-card__link" href="19-delta-economy-analysis.pdf">
+        <figure class="feature-card__media">
+          <img src="assets/home/feature-delta.jpg" alt="搜打撤经济系统三角关系图：不删档、物价正常、搜刮体验好互相牵制" width="921" height="392" loading="lazy">
+        </figure>
+        <div class="feature-card__copy">
+          <p class="feature-card__meta"><span class="feature-card__pick">精选 02</span><span>经济系统 · 搜打撤</span></p>
+          <h3 class="feature-card__title">搜打撤经济系统的困境与解法分析：以《三角洲行动》为例</h3>
+          <p class="feature-card__desc">【不删档】【物价正常】【搜刮体验好】为何难以兼得？从循环和机制出发，给出三条设计解法。</p>
+          <p class="feature-card__foot"><span class="feature-card__kind">PDF · 7 页</span><span class="feature-card__more">阅读全文 <span aria-hidden="true">→</span></span></p>
+        </div>
+      </a>
+    </article>
+    <article class="feature-card">
+      <a class="feature-card__link" href="21-ai-short-form-platforms.pdf">
+        <figure class="feature-card__media">
+          <img src="assets/home/feature-ai.jpg" alt="短视频平台体验流程图：直接开始播放，几百毫秒判断是否感兴趣，然后看完或刷走" width="914" height="651" loading="lazy">
+        </figure>
+        <div class="feature-card__copy">
+          <p class="feature-card__meta"><span class="feature-card__pick">精选 03</span><span>游戏观察 · AI 工作流</span></p>
+          <h3 class="feature-card__title">AI生产大爆发时代 短平快平台可能诞生的新形式</h3>
+          <p class="feature-card__desc">从时间尺度与认知模式拆解长视频和短视频，推演 AI 时代的【短游戏平台】与【短影游平台】。</p>
+          <p class="feature-card__foot"><span class="feature-card__kind">PDF · 8 页</span><span class="feature-card__more">阅读全文 <span aria-hidden="true">→</span></span></p>
+        </div>
+      </a>
+    </article>
+  </div>
+</section>
 
-## 设计思考集
+<section class="home-section" id="design-notes" aria-labelledby="设计思考集">
+  <h2 id="设计思考集">设计思考集</h2>
+  <p class="home-section__lede">系统与数值、方法与协作、学习与观察。共 19 篇，可按主题筛选。</p>
+  <div class="topic-cloud" id="topic-cloud">
+    <div class="topic-cloud__head">
+      <span class="topic-cloud__label">主题索引</span>
+      <span class="topic-cloud__hint">点一个词，筛出相关文章</span>
+    </div>
+    <div class="topic-cloud__words">
+      <button class="topic-word topic-word--xl" type="button" data-topic="数值建模" aria-pressed="false">数值建模</button>
+      <button class="topic-word topic-word--xl" type="button" data-topic="AI 工作流" aria-pressed="false">AI 工作流</button>
+      <button class="topic-word topic-word--lg" type="button" data-topic="团队协作" aria-pressed="false">团队协作</button>
+      <button class="topic-word topic-word--lg" type="button" data-topic="战斗数值" aria-pressed="false">战斗数值</button>
+      <button class="topic-word topic-word--lg" type="button" data-topic="游戏观察" aria-pressed="false">游戏观察</button>
+      <button class="topic-word topic-word--lg" type="button" data-topic="学习笔记" aria-pressed="false">学习笔记</button>
+      <button class="topic-word topic-word--lg" type="button" data-topic="Agent 协作" aria-pressed="false">Agent 协作</button>
+      <button class="topic-word topic-word--md" type="button" data-topic="数值膨胀" aria-pressed="false">数值膨胀</button>
+      <button class="topic-word topic-word--md" type="button" data-topic="随机性" aria-pressed="false">随机性</button>
+      <button class="topic-word topic-word--md" type="button" data-topic="经济系统" aria-pressed="false">经济系统</button>
+      <button class="topic-word topic-word--md" type="button" data-topic="领域 Harness" aria-pressed="false">领域 Harness</button>
+      <button class="topic-word topic-word--md" type="button" data-topic="因果推断" aria-pressed="false">因果推断</button>
+      <button class="topic-word topic-word--sm" type="button" data-topic="蒙特卡洛" aria-pressed="false">蒙特卡洛</button>
+      <button class="topic-word topic-word--sm" type="button" data-topic="马尔可夫链" aria-pressed="false">马尔可夫链</button>
+      <button class="topic-word topic-word--sm" type="button" data-topic="搜打撤" aria-pressed="false">搜打撤</button>
+      <button class="topic-word topic-word--sm" type="button" data-topic="认知偏差" aria-pressed="false">认知偏差</button>
+    </div>
+  </div>
+  <div class="topic-result" id="topic-result" role="status" aria-live="polite" hidden>
+    <span>主题：<strong id="topic-result-name"></strong></span>
+    <span>找到 <strong id="topic-result-count"></strong> 篇</span>
+    <button class="topic-result__clear" id="topic-result-clear" type="button">清除筛选</button>
+  </div>
+  <details class="note-archive" id="note-archive">
+    <summary class="note-archive__summary">
+      <span class="note-archive__title">全部设计思考</span>
+      <span class="note-archive__meta">19 篇 · 三个分类</span>
+      <span class="note-archive__chevron" aria-hidden="true">+</span>
+    </summary>
+    <div class="note-groups">
+      <div class="note-group">
+        <h3 id="系统与数值">系统与数值 <span class="note-group__count">11 篇</span></h3>
+        <div class="note-grid">
+          <article class="note-card" data-topics="经济系统|搜打撤|数值结构">
+            <a class="note-card__link" href="19-delta-economy-analysis.pdf">
+              <div class="note-card__top">
+                <span class="note-card__num">01</span>
+                <span class="note-card__type">PDF</span>
+              </div>
+              <h4 class="note-card__title">搜打撤经济系统的困境与解法分析：以《三角洲行动》为例</h4>
+              <p class="note-card__desc">拆解【不删档】【物价正常】【搜刮体验好】的三角矛盾，并给出三条循环与机制解法。</p>
+              <div class="note-card__foot">
+                <span class="note-tag">经济系统</span>
+                <span class="note-tag">搜打撤</span>
+                <span class="note-tag">数值结构</span>
+                <span class="note-card__more" aria-hidden="true">阅读 →</span>
+              </div>
+            </a>
+          </article>
+          <article class="note-card" data-topics="AI 工作流|领域 Harness|知识库">
+            <a class="note-card__link" href="20-soc-domain-harness.pdf">
+              <div class="note-card__top">
+                <span class="note-card__num">02</span>
+                <span class="note-card__type">PDF</span>
+              </div>
+              <h4 class="note-card__title">系统策划的领域 Harness</h4>
+              <p class="note-card__desc">把五类高频事务收进一套可检索的本地工作台：接起五处信息，沉淀 95 条领域知识。</p>
+              <div class="note-card__foot">
+                <span class="note-tag">AI 工作流</span>
+                <span class="note-tag">领域 Harness</span>
+                <span class="note-tag">知识库</span>
+                <span class="note-card__more" aria-hidden="true">阅读 →</span>
+              </div>
+            </a>
+          </article>
+          <article class="note-card" data-topics="游戏观察|AI 工作流|短游戏平台">
+            <a class="note-card__link" href="21-ai-short-form-platforms.pdf">
+              <div class="note-card__top">
+                <span class="note-card__num">03</span>
+                <span class="note-card__type">PDF</span>
+              </div>
+              <h4 class="note-card__title">AI生产大爆发时代 短平快平台可能诞生的新形式</h4>
+              <p class="note-card__desc">对比长视频与短视频的认知模式，推演 AI 时代的【短游戏平台】与【短影游平台】。</p>
+              <div class="note-card__foot">
+                <span class="note-tag">游戏观察</span>
+                <span class="note-tag">AI 工作流</span>
+                <span class="note-tag">短游戏平台</span>
+                <span class="note-card__more" aria-hidden="true">阅读 →</span>
+              </div>
+            </a>
+          </article>
+          <article class="note-card" data-topics="数值膨胀|数值建模|明日方舟">
+            <a class="note-card__link" href="01-arknights-analysis">
+              <div class="note-card__top">
+                <span class="note-card__num">04</span>
+                <span class="note-card__type">笔记</span>
+              </div>
+              <h4 class="note-card__title">数值膨胀的升维破局：以明日方舟为例的长线游戏数值设计分析</h4>
+              <p class="note-card__desc">从升维、退环境、随机与消耗四个角度，分析明日方舟的数值膨胀控制策略与改进方向。</p>
+              <div class="note-card__foot">
+                <span class="note-tag">数值膨胀</span>
+                <span class="note-tag">数值建模</span>
+                <span class="note-tag">明日方舟</span>
+                <span class="note-card__more" aria-hidden="true">阅读 →</span>
+              </div>
+            </a>
+          </article>
+          <article class="note-card" data-topics="随机性|概率设计|明日方舟">
+            <a class="note-card__link" href="02-random-pool-solution">
+              <div class="note-card__top">
+                <span class="note-card__num">05</span>
+                <span class="note-card__type">笔记</span>
+              </div>
+              <h4 class="note-card__title">随机池过大导致随机体验下降的解决方案</h4>
+              <p class="note-card__desc">以明日方舟【中坚寻访】为例，用【分而治之，打标签分组】缓解随机池扩大的体验下降。</p>
+              <div class="note-card__foot">
+                <span class="note-tag">随机性</span>
+                <span class="note-tag">概率设计</span>
+                <span class="note-tag">明日方舟</span>
+                <span class="note-card__more" aria-hidden="true">阅读 →</span>
+              </div>
+            </a>
+          </article>
+          <article class="note-card" data-topics="战斗数值|数值框架|恐怖黎明">
+            <a class="note-card__link" href="03-grim-dawn-analysis.pdf">
+              <div class="note-card__top">
+                <span class="note-card__num">06</span>
+                <span class="note-card__type">PDF</span>
+              </div>
+              <h4 class="note-card__title">恐怖黎明数值拆解V0.1</h4>
+              <p class="note-card__desc">分析恐怖黎明的战斗数值框架。</p>
+              <div class="note-card__foot">
+                <span class="note-tag">战斗数值</span>
+                <span class="note-tag">数值框架</span>
+                <span class="note-tag">恐怖黎明</span>
+                <span class="note-card__more" aria-hidden="true">阅读 →</span>
+              </div>
+            </a>
+          </article>
+          <article class="note-card" data-topics="反应模式|战斗设计|数值设计">
+            <a class="note-card__link" href="17-reaction-mode-design.md">
+              <div class="note-card__top">
+                <span class="note-card__num">07</span>
+                <span class="note-card__type">笔记</span>
+                <span class="note-card__badge">WIP</span>
+              </div>
+              <h4 class="note-card__title">游戏反应模式设计策略：运动反应 vs 认知反应的选择与平衡</h4>
+              <p class="note-card__desc">从反应模式切入，分析两类反应类型对应的游戏风格、受众与数值设计范式。</p>
+              <div class="note-card__foot">
+                <span class="note-tag">反应模式</span>
+                <span class="note-tag">战斗设计</span>
+                <span class="note-tag">数值设计</span>
+                <span class="note-card__more" aria-hidden="true">阅读 →</span>
+              </div>
+            </a>
+          </article>
+          <article class="note-card" data-topics="数值建模|战斗数值|伤害公式">
+            <a class="note-card__link" href="11-attack-defense-priority-analysis">
+              <div class="note-card__top">
+                <span class="note-card__num">08</span>
+                <span class="note-card__type">笔记</span>
+              </div>
+              <h4 class="note-card__title">先升攻还是先升防？</h4>
+              <p class="note-card__desc">用数学建模比较攻防升级优先级，推导减法与乘法伤害公式，并以星际争霸2实战验证。</p>
+              <div class="note-card__foot">
+                <span class="note-tag">数值建模</span>
+                <span class="note-tag">战斗数值</span>
+                <span class="note-tag">伤害公式</span>
+                <span class="note-card__more" aria-hidden="true">阅读 →</span>
+              </div>
+            </a>
+          </article>
+          <article class="note-card" data-topics="数值建模|兰彻斯特方程|战斗理论">
+            <a class="note-card__link" href="12-lanchester-laws">
+              <div class="note-card__top">
+                <span class="note-card__num">09</span>
+                <span class="note-card__type">笔记</span>
+              </div>
+              <h4 class="note-card__title">兰彻斯特方程学习笔记</h4>
+              <p class="note-card__desc">总结线性法则和平方法则的兰彻斯特方程及推导，并纠正分离变量法理解中的偏差。</p>
+              <div class="note-card__foot">
+                <span class="note-tag">数值建模</span>
+                <span class="note-tag">兰彻斯特方程</span>
+                <span class="note-tag">战斗理论</span>
+                <span class="note-card__more" aria-hidden="true">阅读 →</span>
+              </div>
+            </a>
+          </article>
+          <article class="note-card" data-topics="数值建模|蒙特卡洛|数值模拟">
+            <a class="note-card__link" href="13-monte-carlo">
+              <div class="note-card__top">
+                <span class="note-card__num">10</span>
+                <span class="note-card__type">笔记</span>
+              </div>
+              <h4 class="note-card__title">蒙特卡洛方法学习笔记</h4>
+              <p class="note-card__desc">整理蒙特卡洛方法的数学原理与生产意义：解析解难求时，复杂系统的最佳选择。</p>
+              <div class="note-card__foot">
+                <span class="note-tag">数值建模</span>
+                <span class="note-tag">蒙特卡洛</span>
+                <span class="note-tag">数值模拟</span>
+                <span class="note-card__more" aria-hidden="true">阅读 →</span>
+              </div>
+            </a>
+          </article>
+          <article class="note-card" data-topics="数值建模|马尔可夫链|数值模拟">
+            <a class="note-card__link" href="14-game_markov-chain-steady-state-guide">
+              <div class="note-card__top">
+                <span class="note-card__num">11</span>
+                <span class="note-card__type">笔记</span>
+              </div>
+              <h4 class="note-card__title">马尔科夫链平稳状态的通用求解流程</h4>
+              <p class="note-card__desc">从特征值理论到代码实现，梳理马尔可夫链平稳状态的求解流程，用于游戏数值建模。</p>
+              <div class="note-card__foot">
+                <span class="note-tag">数值建模</span>
+                <span class="note-tag">马尔可夫链</span>
+                <span class="note-tag">数值模拟</span>
+                <span class="note-card__more" aria-hidden="true">阅读 →</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+      <div class="note-group">
+        <h3 id="方法与协作">方法与协作 <span class="note-group__count">4 篇</span></h3>
+        <div class="note-grid">
+          <article class="note-card" data-topics="数值开发|团队协作|工作方法">
+            <a class="note-card__link" href="05-development-paradox.md">
+              <div class="note-card__top">
+                <span class="note-card__num">01</span>
+                <span class="note-card__type">笔记</span>
+              </div>
+              <h4 class="note-card__title">前期开发与后验结果无法获取的矛盾</h4>
+              <p class="note-card__desc">分析数值开发时，需要后验结果、初次开发却没有的困境，并给出解决方案。</p>
+              <div class="note-card__foot">
+                <span class="note-tag">数值开发</span>
+                <span class="note-tag">团队协作</span>
+                <span class="note-tag">工作方法</span>
+                <span class="note-card__more" aria-hidden="true">阅读 →</span>
+              </div>
+            </a>
+          </article>
+          <article class="note-card" data-topics="因果推断|数据分析|团队协作">
+            <a class="note-card__link" href="07-Causality-and-Correlation">
+              <div class="note-card__top">
+                <span class="note-card__num">02</span>
+                <span class="note-card__type">笔记</span>
+              </div>
+              <h4 class="note-card__title">关于因果性和相关性的一点思考</h4>
+              <p class="note-card__desc">探讨如何避开相关性陷阱，用严格的验证框架把数据相关性转化为可靠的因果判断。</p>
+              <div class="note-card__foot">
+                <span class="note-tag">因果推断</span>
+                <span class="note-tag">数据分析</span>
+                <span class="note-tag">团队协作</span>
+                <span class="note-card__more" aria-hidden="true">阅读 →</span>
+              </div>
+            </a>
+          </article>
+          <article class="note-card" data-topics="认知偏差|团队协作|后见之明偏差">
+            <a class="note-card__link" href="16-hindsight-bias-and-team-collaboration">
+              <div class="note-card__top">
+                <span class="note-card__num">03</span>
+                <span class="note-card__type">笔记</span>
+              </div>
+              <h4 class="note-card__title">主策划团队协作心得：避免后见之明偏差与无意义行为</h4>
+              <p class="note-card__desc">剖析后见之明偏差的形成机制，说明【事后质问替代方案】为何无意义，并给出团队实践方法。</p>
+              <div class="note-card__foot">
+                <span class="note-tag">认知偏差</span>
+                <span class="note-tag">团队协作</span>
+                <span class="note-tag">后见之明偏差</span>
+                <span class="note-card__more" aria-hidden="true">阅读 →</span>
+              </div>
+            </a>
+          </article>
+          <article class="note-card" data-topics="Agent 协作|OpenClaw|AI 工作流">
+            <a class="note-card__link" href="04-reaction-mode-design">
+              <div class="note-card__top">
+                <span class="note-card__num">04</span>
+                <span class="note-card__type">笔记</span>
+              </div>
+              <h4 class="note-card__title">使用OpenClaw进行多agent辅助游戏设计的思考</h4>
+              <p class="note-card__desc">从多 Agent 协作切入，探讨 Actor-Critic 在游戏内容设计与 Prompt 调度中的启发。</p>
+              <div class="note-card__foot">
+                <span class="note-tag">Agent 协作</span>
+                <span class="note-tag">OpenClaw</span>
+                <span class="note-tag">AI 工作流</span>
+                <span class="note-card__more" aria-hidden="true">阅读 →</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+      <div class="note-group">
+        <h3 id="学习与观察">学习与观察 <span class="note-group__count">4 篇</span></h3>
+        <div class="note-grid">
+          <article class="note-card" data-topics="编程基础|面向对象|Java">
+            <a class="note-card__link" href="08-java-oop-fundamentals-for-game-development">
+              <div class="note-card__top">
+                <span class="note-card__num">01</span>
+                <span class="note-card__type">笔记</span>
+              </div>
+              <h4 class="note-card__title">Java面向对象编程核心概念总结</h4>
+              <p class="note-card__desc">总结游戏开发中的 Java 面向对象核心概念：重载、重写、设计模式，以及与 C 语言的对比。</p>
+              <div class="note-card__foot">
+                <span class="note-tag">编程基础</span>
+                <span class="note-tag">面向对象</span>
+                <span class="note-tag">Java</span>
+                <span class="note-card__more" aria-hidden="true">阅读 →</span>
+              </div>
+            </a>
+          </article>
+          <article class="note-card" data-topics="编程模式|学习笔记|系统思维">
+            <a class="note-card__link" href="09-coding-mode-metaphor">
+              <div class="note-card__top">
+                <span class="note-card__num">02</span>
+                <span class="note-card__type">笔记</span>
+              </div>
+              <h4 class="note-card__title">不同编程模式的形象化比喻</h4>
+              <p class="note-card__desc">用生活中的场景，形象描述轮询、事件驱动、状态机、直接调用四种常用编程模式。</p>
+              <div class="note-card__foot">
+                <span class="note-tag">编程模式</span>
+                <span class="note-tag">学习笔记</span>
+                <span class="note-tag">系统思维</span>
+                <span class="note-card__more" aria-hidden="true">阅读 →</span>
+              </div>
+            </a>
+          </article>
+          <article class="note-card" data-topics="AI 学习|学习笔记|有效失败">
+            <a class="note-card__link" href="18-productive-failure-ai-learning">
+              <div class="note-card__top">
+                <span class="note-card__num">03</span>
+                <span class="note-card__type">笔记</span>
+              </div>
+              <h4 class="note-card__title">AI 秒出答案的时代，先失败才是最好的学习方法</h4>
+              <p class="note-card__desc">从有效失败、认知卸载与 AI 辅助学习出发，整理【先自己试错，再使用 AI】的学习流程。</p>
+              <div class="note-card__foot">
+                <span class="note-tag">AI 学习</span>
+                <span class="note-tag">学习笔记</span>
+                <span class="note-tag">有效失败</span>
+                <span class="note-card__more" aria-hidden="true">阅读 →</span>
+              </div>
+            </a>
+          </article>
+          <article class="note-card" data-topics="XR|游戏观察|交互设计">
+            <a class="note-card__link" href="15-XR-vs-phone">
+              <div class="note-card__top">
+                <span class="note-card__num">04</span>
+                <span class="note-card__type">笔记</span>
+              </div>
+              <h4 class="note-card__title">VR/AR娱乐：体验的点缀，而非平面媒体的替代</h4>
+              <p class="note-card__desc">从人体工程学、便携性与内容生态出发，说明手机为何是娱乐终点，VR/AR 只是补充。</p>
+              <div class="note-card__foot">
+                <span class="note-tag">XR</span>
+                <span class="note-tag">游戏观察</span>
+                <span class="note-tag">交互设计</span>
+                <span class="note-card__more" aria-hidden="true">阅读 →</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </details>
+</section>
 
-### 系统与数值
-
-**1. [搜打撤经济系统的困境与解法分析：以《三角洲行动》为例](19-delta-economy-analysis.pdf)**
-
-从【带入战备 → 局内搜刮 → 撤离 → 再投资】的循环出发，拆解【不删档】-【物价正常】-【搜刮体验】三者不可兼得的结构性矛盾，并给出三条出口与托底机制的设计解法（展示向家园、休闲玩法、福利局分层）。
-
-**2. [系统策划的领域 Harness](20-soc-domain-harness.pdf)**
-
-把系统策划工作中的五类高频事务（查实现 / 写初稿 / 做原型 / 管知识 / 合表冲突）整合成一套本地工作台：五处信息接成可检索底座，沉淀 95 条领域知识，每个入口先写清【什么算做对】，缺陷定位效率提升 90%+。8 页 PDF，含界面截图与两个完整案例。
-
-**3. [AI生产大爆发时代 短平快平台可能诞生的新形式](21-ai-short-form-platforms.pdf)**
-
-对比长视频与短视频在时间尺度与认知模式上的差异，归纳出【短期反馈】与【几乎不需要脑力】两大特征，推演 AI 生产大爆发时代可能诞生的【短游戏平台】与【短影游平台】，并列举恺英网络 Soonplay、腾讯光子造化工坊等市面产品。
-
-**4. [数值膨胀的升维破局：以明日方舟为例的长线游戏数值设计分析](01-arknights-analysis)**
-
-从升维、退环境、随机、消耗四个角度分析了明日方舟的数值膨胀控制策略，以及提出后续的改进建议。
-
-**5. [随机池过大导致随机体验下降的解决方案](02-random-pool-solution)**
-
-以明日方舟【中坚寻访】为例，提出"分而治之，打标签分组"的方案，改善长线游戏中内容增加，随机池扩大导致的随机体验下降的问题。
-
-**6. [恐怖黎明数值拆解V0.1](03-grim-dawn-analysis.pdf)**
-
-分析了恐怖黎明的战斗数值框架。
-
-**7. [游戏反应模式设计策略：运动反应 vs 认知反应的选择与平衡](17-reaction-mode-design.md)**  *WIP*
-
-从反应模式分析了两类反应类型对应的游戏风格、受众以及数值设计范式区别。
-
-**8. [先升攻还是先升防？](11-attack-defense-priority-analysis)**
-
-通过数学建模分析游戏中攻击力与防御力的升级优先级，提供减法与乘法伤害公式的完整推导过程，并结合星际争霸2实战案例验证理论有效性。
-
-**9. [兰彻斯特方程学习笔记](12-lanchester-laws)**
-
-总结了线性法则和平方法则的兰彻斯特方程及其数学推导，并且纠正了对于分离变量法理解不够到位的地方。
-
-**10. [蒙特卡洛方法学习笔记](13-monte-carlo)**
-
-整理蒙特卡洛方法的数学原理基础，以及在实际生产中的意义：看似"力大砖飞"，实则是复杂系统解析解无法求得情况下的最佳选择。
-
-**11. [马尔科夫链平稳状态的通用求解流程](14-game_markov-chain-steady-state-guide)**
-
-整理了马尔科夫链平稳状态求解的流程，从特征值理论到代码实现，完整解决游戏数值建模中的马尔科夫链平稳状态分析问题。
-
-### 方法与协作
-
-**1. [前期开发与后验结果无法获取的矛盾](05-development-paradox.md)**
-
-分析了数值开发时，需要某个后验结果，但初次开发时并没有这个后验结果的困境及其解决方案。
-
-**2. [关于因果性和相关性的一点思考](07-Causality-and-Correlation)**
-
-探讨了如何避免相关性陷阱，通过严格的验证框架将数据相关性转化为可靠的因果性判断，建立游戏开发决策的科学依据。
-
-**3. [主策划团队协作心得：避免后见之明偏差与无意义行为](16-hindsight-bias-and-team-collaboration)**
-
-从认知科学角度深入剖析后见之明偏差（Hindsight Bias）的形成机制，分析为什么"事后质问替代方案"是无意义的行为，总结策划工作中的常见陷阱，并提出建立健康团队文化的实践方法。
-
-**4. [使用OpenClaw进行多agent辅助游戏设计的思考](04-reaction-mode-design)**
-
-从多Agent协作的角度，探讨了Actor-Critic架构在游戏内容设计中的应用，以及强化学习思想对设计Prompt和调度架构的启发。
-
-### 学习与观察
-
-**1. [Java面向对象编程核心概念总结](08-java-oop-fundamentals-for-game-development)**
-
-总结了在游戏开发中Java面向对象编程的核心概念，包括方法重载、方法重写、设计模式以及与C语言的对比分析。
-
-**2. [不同编程模式的形象化比喻](09-coding-mode-metaphor)**
-
-用生活中的场景对常用的编程模式：轮询、事件驱动、状态机、直接调用，进行了形象描述。
-
-**3. [AI 秒出答案的时代，先失败才是最好的学习方法](18-productive-failure-ai-learning)**
-
-转载入口与阅读笔记：从有效失败、认知卸载和 AI 辅助学习的角度，整理“先自己试错，再使用 AI”的学习流程。
-
-**4. [VR/AR娱乐：体验的点缀，而非平面媒体的替代](15-XR-vs-phone)**
-
-从人体工程学、便携性、内容生态等维度分析为什么手机是人类娱乐的终极形态，而VR/AR只能是特定场景下的体验补充。
-
----
-
-## 实践项目
-
-**1. [自由的边界(Papers, Please AI版）](papers-please-ai/)**
-
-以Lucas Pope开发的《Papers, please》、以及《绝区零》办证件活动玩法为灵感，使用OpenClaw开发的入境审批模拟游戏。玩家扮演米国入境审查官，和AI大模型扮演的不同背景的申请人进行自由对话，决定是否放行。放行结果对游戏结局产生影响，例如拒绝过多留学生导致科技停滞。
-
-**2. [Wireless Communication Journey](https://wvlsinvj.manus.space/)**
-
-使用Manus开发的网页小游戏，通俗地解释了信息从发送者传输到接收者的全过程及其原理。
-
----
+<section class="home-section" aria-labelledby="实践项目">
+  <h2 id="实践项目">实践项目</h2>
+  <p class="home-section__lede">两个可以打开就玩的 AI 实践。</p>
+  <div class="note-grid note-grid--projects">
+    <article class="note-card">
+      <a class="note-card__link" href="papers-please-ai/">
+        <div class="note-card__top"><span class="note-card__num">01</span><span class="note-card__type">Demo</span></div>
+        <h4 class="note-card__title">自由的边界(Papers, Please AI版）</h4>
+        <p class="note-card__desc">以《Papers, Please》与《绝区零》办证玩法为灵感，用 OpenClaw 做的入境审批对话游戏：和 AI 申请人自由对话，决定是否放行。</p>
+        <div class="note-card__foot"><span class="note-tag">可玩 Demo</span><span class="note-tag">Agent 协作</span><span class="note-tag">AI 游戏</span><span class="note-card__more" aria-hidden="true">打开 →</span></div>
+      </a>
+    </article>
+    <article class="note-card">
+      <a class="note-card__link" href="https://wvlsinvj.manus.space/" target="_blank" rel="noopener">
+        <div class="note-card__top"><span class="note-card__num">02</span><span class="note-card__type">Demo</span></div>
+        <h4 class="note-card__title">Wireless Communication Journey</h4>
+        <p class="note-card__desc">用 Manus 做的网页小游戏，通俗地讲清信息从发送者传到接收者的全过程及其原理。</p>
+        <div class="note-card__foot"><span class="note-tag">可玩 Demo</span><span class="note-tag">游戏原型</span><span class="note-tag">AI 编程</span><span class="note-card__more" aria-hidden="true">打开 →</span></div>
+      </a>
+    </article>
+  </div>
+</section>
 
 ## 系统设计理论
 

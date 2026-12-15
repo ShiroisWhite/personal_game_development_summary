@@ -133,5 +133,114 @@
     }
   })();
   </script>
+
+  <script>
+  (function () {
+    "use strict";
+
+    /* ---- 首页：主题词筛选 / 按主题展开设计思考集 ---- */
+    var cloud = document.getElementById("topic-cloud");
+    var section = document.getElementById("design-notes");
+    var archive = document.getElementById("note-archive");
+    var result = document.getElementById("topic-result");
+    if (!cloud || !section || !archive || !result) { return; }
+
+    var buttons = Array.prototype.slice.call(cloud.querySelectorAll("button[data-topic]"));
+    var cards = Array.prototype.slice.call(section.querySelectorAll(".note-group .note-card"));
+    var groups = Array.prototype.slice.call(section.querySelectorAll(".note-group"));
+    var resultName = document.getElementById("topic-result-name");
+    var resultCount = document.getElementById("topic-result-count");
+    var clear = document.getElementById("topic-result-clear");
+    var meta = archive.querySelector(".note-archive__meta");
+    var metaDefault = meta ? meta.textContent : "";
+    var total = cards.length;
+    var counts = {};
+    var cardTopics = cards.map(function (card) {
+      var list = (card.getAttribute("data-topics") || "").split("|").map(function (s) { return s.trim(); });
+      list.forEach(function (t) { counts[t] = (counts[t] || 0) + 1; });
+      return list;
+    });
+    var current = "";
+
+    function apply(topic, shouldScroll) {
+      if (topic && !counts[topic]) { topic = ""; }
+      current = topic;
+
+      buttons.forEach(function (button) {
+        button.setAttribute("aria-pressed", button.getAttribute("data-topic") === topic ? "true" : "false");
+      });
+
+      cards.forEach(function (card, i) {
+        card.hidden = !!topic && cardTopics[i].indexOf(topic) === -1;
+      });
+
+      groups.forEach(function (group) {
+        var shown = 0;
+        Array.prototype.forEach.call(group.querySelectorAll(".note-card"), function (card) {
+          if (!card.hidden) { shown += 1; }
+        });
+        group.hidden = shown === 0;
+        var count = group.querySelector(".note-group__count");
+        if (count) { count.textContent = shown + " 篇"; }
+      });
+
+      result.hidden = !topic;
+      if (topic) {
+        resultName.textContent = topic;
+        resultCount.textContent = String(counts[topic]);
+        archive.open = true;
+        if (meta) { meta.textContent = "筛选结果 · " + counts[topic] + " 篇"; }
+      } else {
+        if (meta) { meta.textContent = metaDefault; }
+      }
+
+      try {
+        var url = new URL(window.location.href);
+        if (topic) { url.searchParams.set("topic", topic); url.hash = "design-notes"; }
+        else {
+          url.searchParams.delete("topic");
+          if (url.hash === "#design-notes") { url.hash = ""; }
+        }
+        window.history.replaceState(null, "", url.pathname + url.search + url.hash);
+      } catch (e) {}
+
+      if (topic && shouldScroll) {
+        section.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }
+
+    buttons.forEach(function (button) {
+      var topic = button.getAttribute("data-topic") || "";
+      button.setAttribute("aria-controls", "note-archive");
+      button.title = "按【" + topic + "】筛选";
+      button.addEventListener("click", function () {
+        var next = current === topic ? "" : topic;
+        apply(next, !!next);
+      });
+    });
+
+    if (clear) {
+      clear.addEventListener("click", function () {
+        var previous = current;
+        apply("", false);
+        for (var i = 0; i < buttons.length; i += 1) {
+          if (buttons[i].getAttribute("data-topic") === previous) { buttons[i].focus(); break; }
+        }
+      });
+    }
+
+    var initial = "";
+    try { initial = new URLSearchParams(window.location.search).get("topic") || ""; } catch (e) {}
+    if (initial && counts[initial]) {
+      apply(initial, false);
+    } else if (initial) {
+      try {
+        var clean = new URL(window.location.href);
+        clean.searchParams.delete("topic");
+        window.history.replaceState(null, "", clean.pathname + clean.search + clean.hash);
+      } catch (e) {}
+    }
+  })();
+  </script>
 </body>
 </html>
