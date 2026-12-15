@@ -647,7 +647,7 @@ body.is-home .page h2::before {
   color: var(--ink-3);
 }
 
-/* ---------- 11. 首页：导读、精选、主题索引与条目卡 ---------- */
+/* ---------- 11. 首页：导读、精选、主题筛选与条目卡 ---------- */
 
 body.is-home { --measure: 48rem; }
 
@@ -748,14 +748,6 @@ body.is-home { --measure: 48rem; }
 .page .home-hero__actions a.hero-cta--primary:hover { background: var(--accent); border-color: var(--accent); color: var(--paper); }
 .hero-cta--primary span { transition: transform .16s var(--ease); }
 .hero-cta--primary:hover span { transform: translateY(2px); }
-
-.page .home-section__lede {
-  max-width: 40rem;
-  margin: -.35rem 0 1.25rem;
-  font-size: .92rem;
-  line-height: 1.75;
-  color: var(--ink-3);
-}
 
 /* 精选三篇 */
 .feature-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; align-items: stretch; }
@@ -871,7 +863,6 @@ body.is-home { --measure: 48rem; }
 }
 .topic-cloud__head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem .85rem; margin: 0 0 .45rem; }
 .topic-cloud__label { font-family: var(--mono); font-size: .65rem; letter-spacing: .16em; color: var(--accent); }
-.topic-cloud__hint { font-size: .76rem; color: var(--ink-3); }
 .topic-cloud__words { display: flex; flex-wrap: wrap; align-items: baseline; gap: .12rem .95rem; }
 .topic-word {
   appearance: none;

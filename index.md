@@ -6,21 +6,20 @@ title: 白紫晨 · 游戏设计思考录
 <div class="home-hero">
   <p class="home-hero__kicker">白紫晨 · 游戏系统策划</p>
   <h1 id="游戏设计思考录">游戏设计思考录</h1>
-  <p class="home-hero__lede">写系统设计、数值推演，也记录 AI 如何进入策划的日常工作。</p>
+  <p class="home-hero__lede">系统设计 · 数值建模 · AI 工作流</p>
   <div class="home-hero__stats">
     <a href="#设计思考集"><strong>19</strong><span>篇设计思考</span></a>
     <a href="#系统设计理论"><strong>7</strong><span>篇方法论</span></a>
     <a href="#实践项目"><strong>2</strong><span>个实践项目</span></a>
   </div>
   <p class="home-hero__actions">
-    <a class="hero-cta hero-cta--primary" href="#featured">从三篇代表作开始 <span aria-hidden="true">↓</span></a>
+    <a class="hero-cta hero-cta--primary" href="#featured">精选阅读 <span aria-hidden="true">↓</span></a>
     <a class="hero-cta" href="#design-notes">全部文章</a>
   </p>
 </div>
 
 <section class="home-section" aria-labelledby="featured">
-  <h2 id="featured">从这里开始</h2>
-  <p class="home-section__lede">第一次来，就从这三篇读起。</p>
+  <h2 id="featured">精选阅读</h2>
   <div class="feature-grid">
     <article class="feature-card feature-card--lead">
       <a class="feature-card__link" href="20-soc-domain-harness.pdf">
@@ -66,11 +65,9 @@ title: 白紫晨 · 游戏设计思考录
 
 <section class="home-section" id="design-notes" aria-labelledby="设计思考集">
   <h2 id="设计思考集">设计思考集</h2>
-  <p class="home-section__lede">系统与数值、方法与协作、学习与观察。共 19 篇，可按主题筛选。</p>
-  <div class="topic-cloud" id="topic-cloud">
+  <div class="topic-cloud" id="topic-cloud" role="group" aria-label="主题筛选">
     <div class="topic-cloud__head">
-      <span class="topic-cloud__label">主题索引</span>
-      <span class="topic-cloud__hint">点一个词，筛出相关文章</span>
+      <span class="topic-cloud__label">主题筛选</span>
     </div>
     <div class="topic-cloud__words">
       <button class="topic-word topic-word--xl" type="button" data-topic="数值建模" aria-pressed="false">数值建模</button>
@@ -92,14 +89,14 @@ title: 白紫晨 · 游戏设计思考录
     </div>
   </div>
   <div class="topic-result" id="topic-result" role="status" aria-live="polite" hidden>
-    <span>主题：<strong id="topic-result-name"></strong></span>
-    <span>找到 <strong id="topic-result-count"></strong> 篇</span>
-    <button class="topic-result__clear" id="topic-result-clear" type="button">清除筛选</button>
+    <span><strong id="topic-result-name"></strong></span>
+    <span><strong id="topic-result-count"></strong> 篇</span>
+    <button class="topic-result__clear" id="topic-result-clear" type="button" aria-label="清除主题筛选">清除</button>
   </div>
   <details class="note-archive" id="note-archive">
     <summary class="note-archive__summary">
-      <span class="note-archive__title">全部设计思考</span>
-      <span class="note-archive__meta">19 篇 · 三个分类</span>
+      <span class="note-archive__title">全部文章</span>
+      <span class="note-archive__meta">19 篇</span>
       <span class="note-archive__chevron" aria-hidden="true">+</span>
     </summary>
     <div class="note-groups">
@@ -429,7 +426,6 @@ title: 白紫晨 · 游戏设计思考录
 
 <section class="home-section" aria-labelledby="实践项目">
   <h2 id="实践项目">实践项目</h2>
-  <p class="home-section__lede">两个可以打开就玩的 AI 实践。</p>
   <div class="note-grid note-grid--projects">
     <article class="note-card">
       <a class="note-card__link" href="papers-please-ai/">

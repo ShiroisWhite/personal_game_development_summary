@@ -189,7 +189,7 @@
         resultName.textContent = topic;
         resultCount.textContent = String(counts[topic]);
         archive.open = true;
-        if (meta) { meta.textContent = "筛选结果 · " + counts[topic] + " 篇"; }
+        if (meta) { meta.textContent = counts[topic] + " 篇"; }
       } else {
         if (meta) { meta.textContent = metaDefault; }
       }
