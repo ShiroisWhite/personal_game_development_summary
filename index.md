@@ -204,7 +204,7 @@ title: 白紫晨 · 游戏设计思考录
             </a>
           </article>
           <article class="note-card" data-topics="反应模式|战斗设计|数值设计">
-            <a class="note-card__link" href="17-reaction-mode-design.md">
+            <a class="note-card__link" href="17-reaction-mode-design">
               <div class="note-card__top">
                 <span class="note-card__num">07</span>
                 <span class="note-card__type">笔记</span>
@@ -290,7 +290,7 @@ title: 白紫晨 · 游戏设计思考录
         <h3 id="方法与协作">方法与协作 <span class="note-group__count">4 篇</span></h3>
         <div class="note-grid">
           <article class="note-card" data-topics="数值开发|团队协作|工作方法">
-            <a class="note-card__link" href="05-development-paradox.md">
+            <a class="note-card__link" href="05-development-paradox">
               <div class="note-card__top">
                 <span class="note-card__num">01</span>
                 <span class="note-card__type">笔记</span>

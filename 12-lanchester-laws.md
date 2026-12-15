@@ -1,3 +1,8 @@
+---
+layout: default
+description: "总结线性法则和平方法则的兰彻斯特方程及推导，并纠正分离变量法理解中的偏差。"
+---
+
 # 兰切斯特方程（Lanchester's Laws）完整学习笔记
 
 ## 目录

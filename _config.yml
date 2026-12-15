@@ -9,6 +9,7 @@ highlighter: rouge
 
 plugins:
   - jekyll-feed
+  - jekyll-sitemap
 
 kramdown:
   input: GFM
@@ -20,3 +21,38 @@ kramdown:
 
 # GitHub Pages 数学公式支持
 math_engine: mathjax
+
+# Sitemap：只收录有效内容；草稿与失效页面不向搜索引擎提交
+defaults:
+  - scope:
+      path: "01-arknights-analysis.md"
+    values:
+      sitemap: false
+  - scope:
+      path: "04-reaction-mode-design-旧版.md"
+    values:
+      sitemap: false
+  - scope:
+      path: "OpenClaw-vs-Cursor-对比.md"
+    values:
+      sitemap: false
+  - scope:
+      path: "为什么事后质问替代方案是无意义的行为.md"
+    values:
+      sitemap: false
+  - scope:
+      path: "使用OpenClaw进行多agent游戏内容设计的思考_修订版.md"
+    values:
+      sitemap: false
+  - scope:
+      path: "后见之明偏差（Hindsight Bias）的认知机制详解.md"
+    values:
+      sitemap: false
+  - scope:
+      path: "策划工作中的其他常见无意义行为.md"
+    values:
+      sitemap: false
+  - scope:
+      path: "wireless-communication-journey/index.html"
+    values:
+      sitemap: false

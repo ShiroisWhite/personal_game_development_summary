@@ -1,3 +1,8 @@
+---
+layout: default
+description: "从多 Agent 协作切入，探讨 Actor-Critic 在游戏内容设计与 Prompt 调度中的启发。"
+---
+
 # 使用OpenClaw进行多agent辅助游戏设计的思考
 
 在OpenClaw火热的当下，我尝试性地使用它进行了设计文档的撰写和迭代，这个过程中产生了对多Agent协作辅助游戏设计的方法论的一些思考。

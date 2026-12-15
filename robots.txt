@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shiroiswhite.github.io/personal_game_development_summary/sitemap.xml
